@@ -1,9 +1,9 @@
-#include "tue/config/data.h"
-#include "tue/config/map.h"
+#include "tue/config/data.hpp"
+#include "tue/config/map.hpp"
 
 #include <boost/smart_ptr/make_shared_object.hpp>
 
-#include "tue/config/yaml_emitter.h"
+#include "tue/config/yaml_emitter.hpp"
 
 namespace tue::config
 {

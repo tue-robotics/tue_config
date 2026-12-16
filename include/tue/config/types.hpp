@@ -1,7 +1,7 @@
-#ifndef TUE_CONFIG_TYPES_H_
-#define TUE_CONFIG_TYPES_H_
+#ifndef TUE_CONFIG_TYPES_HPP_
+#define TUE_CONFIG_TYPES_HPP_
 
-#include "tue/config/data_pointer.h"
+#include "tue/config/data_pointer.hpp"
 #include <boost/shared_ptr.hpp>
 
 #include <string>

@@ -1,13 +1,13 @@
-#include <tue/config/data.h>
-#include <tue/config/reader.h>
-#include <tue/config/writer.h>
+#include <tue/config/data.hpp>
+#include <tue/config/reader.hpp>
+#include <tue/config/writer.hpp>
 
-#include <tue/config/yaml_emitter.h>
+#include <tue/config/yaml_emitter.hpp>
 
-#include <tue/config/binary_reader.h>
-#include <tue/config/binary_writer.h>
+#include <tue/config/binary_reader.hpp>
+#include <tue/config/binary_writer.hpp>
 
-#include <tue/config/configuration.h>
+#include <tue/config/configuration.hpp>
 
 #include <iostream>
 #include <sstream>

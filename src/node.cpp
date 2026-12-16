@@ -1,4 +1,4 @@
-#include "tue/config/node.h"
+#include "tue/config/node.hpp"
 
 namespace tue
 {

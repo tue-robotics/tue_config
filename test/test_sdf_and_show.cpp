@@ -1,8 +1,8 @@
 #include <iostream>
 
-#include <tue/config/read.h>
-#include <tue/config/reader_writer.h>
-#include <tue/config/write.h>
+#include <tue/config/read.hpp>
+#include <tue/config/reader_writer.hpp>
+#include <tue/config/write.hpp>
 
 // ----------------------------------------------------------------------------------------------------
 

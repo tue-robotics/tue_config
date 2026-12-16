@@ -1,7 +1,7 @@
-#include "tue/config/map.h"
-#include "tue/config/data.h"
-#include "tue/config/data_pointer.h"
-#include "tue/config/types.h"
+#include "tue/config/map.hpp"
+#include "tue/config/data.hpp"
+#include "tue/config/data_pointer.hpp"
+#include "tue/config/types.hpp"
 #include <boost/smart_ptr/shared_ptr.hpp>
 
 namespace tue::config

@@ -1,7 +1,7 @@
-#ifndef TUE_CONFIG_WRITE_H_
-#define TUE_CONFIG_WRITE_H_
+#ifndef TUE_CONFIG_WRITE_HPP_
+#define TUE_CONFIG_WRITE_HPP_
 
-#include "tue/config/data_pointer.h"
+#include "tue/config/data_pointer.hpp"
 
 namespace tue
 {

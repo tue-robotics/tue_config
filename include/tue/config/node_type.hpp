@@ -1,5 +1,5 @@
-#ifndef TUE_CONFIG_NODE_TYPE_H_
-#define TUE_CONFIG_NODE_TYPE_H_
+#ifndef TUE_CONFIG_NODE_TYPE_HPP_
+#define TUE_CONFIG_NODE_TYPE_HPP_
 
 namespace tue
 {

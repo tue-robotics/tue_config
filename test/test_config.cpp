@@ -1,4 +1,4 @@
-#include <tue/config/configuration.h>
+#include <tue/config/configuration.hpp>
 
 #include <iostream>
 

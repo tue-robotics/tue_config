@@ -1,5 +1,5 @@
-#ifndef TUE_CONFIG_LOADERS_XML_H_
-#define TUE_CONFIG_LOADERS_XML_H_
+#ifndef TUE_CONFIG_LOADERS_XML_HPP_
+#define TUE_CONFIG_LOADERS_XML_HPP_
 
 #include <istream>
 #include <string>
@@ -62,4 +62,4 @@ bool loadFromXMLFile(const std::string& filename, ReaderWriter& config);
 
 } // End of namespace tue
 
-#endif // TUE_CONFIG_LOADERS_XML_H_
+#endif // TUE_CONFIG_LOADERS_XML_HPP_

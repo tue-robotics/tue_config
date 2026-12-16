@@ -1,14 +1,14 @@
-#include "tue/config/yaml_emitter.h"
-#include "tue/config/data.h"
-#include "tue/config/data_pointer.h"
-#include "tue/config/label.h"
-#include "tue/config/node.h"
+#include "tue/config/yaml_emitter.hpp"
+#include "tue/config/data.hpp"
+#include "tue/config/data_pointer.hpp"
+#include "tue/config/label.hpp"
+#include "tue/config/node.hpp"
 
-#include "tue/config/map.h"
-#include "tue/config/node_type.h"
-#include "tue/config/sequence.h"
-#include "tue/config/types.h"
-#include "tue/config/variant.h"
+#include "tue/config/map.hpp"
+#include "tue/config/node_type.hpp"
+#include "tue/config/sequence.hpp"
+#include "tue/config/types.hpp"
+#include "tue/config/variant.hpp"
 #include <map>
 #include <ostream>
 #include <string>

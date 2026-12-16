@@ -1,5 +1,5 @@
-#ifndef TUE_CONFIG_LOADERS_LOADER_FUNCTIONS_H_
-#define TUE_CONFIG_LOADERS_LOADER_FUNCTIONS_H_
+#ifndef TUE_CONFIG_LOADERS_LOADER_FUNCTIONS_HPP_
+#define TUE_CONFIG_LOADERS_LOADER_FUNCTIONS_HPP_
 
 #include <string>
 
@@ -20,4 +20,4 @@ bool strToBool(std::string s, bool& rhs);
 
 } // namespace tue
 
-#endif // TUE_CONFIG_LOADERS_LOADER_FUNCTIONS_H_
+#endif // TUE_CONFIG_LOADERS_LOADER_FUNCTIONS_HPP_

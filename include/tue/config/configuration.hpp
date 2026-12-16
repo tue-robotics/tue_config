@@ -1,7 +1,7 @@
-#ifndef TUE_CONFIG_CONFIGURATION_H_
-#define TUE_CONFIG_CONFIGURATION_H_
+#ifndef TUE_CONFIG_CONFIGURATION_HPP_
+#define TUE_CONFIG_CONFIGURATION_HPP_
 
-#include "tue/config/reader_writer.h"
+#include "tue/config/reader_writer.hpp"
 
 namespace tue
 {

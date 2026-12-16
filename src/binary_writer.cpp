@@ -1,4 +1,4 @@
-#include "tue/config/binary_writer.h"
+#include "tue/config/binary_writer.hpp"
 
 #include <console_bridge/console.h>
 

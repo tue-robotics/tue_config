@@ -1,5 +1,5 @@
 #include <iostream>
-#include <tue/config/variant.h>
+#include <tue/config/variant.hpp>
 
 int main(int argc, char** argv)
 {

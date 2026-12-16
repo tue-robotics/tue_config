@@ -1,7 +1,7 @@
-#ifndef TUE_CONFIG_MAP_H_
-#define TUE_CONFIG_MAP_H_
+#ifndef TUE_CONFIG_MAP_HPP_
+#define TUE_CONFIG_MAP_HPP_
 
-#include "node.h"
+#include "node.hpp"
 
 namespace tue
 {

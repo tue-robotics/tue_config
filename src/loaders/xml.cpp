@@ -6,10 +6,10 @@
 #include <string>
 #include <tinyxml2.h>
 
-#include "loader_functions.h"
-#include "tue/config/loaders/xml.h"
-#include "tue/config/read.h"
-#include "tue/config/reader_writer.h" // IWYU pragma: keep — complete type needed for ReaderWriter method calls
+#include "loader_functions.hpp"
+#include "tue/config/loaders/xml.hpp"
+#include "tue/config/read.hpp"
+#include "tue/config/reader_writer.hpp" // IWYU pragma: keep — complete type needed for ReaderWriter method calls
 
 #include <filesystem>
 

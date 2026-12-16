@@ -1,7 +1,7 @@
-#ifndef TUE_CONFIG_LOADERS_YAML_H_
-#define TUE_CONFIG_LOADERS_YAML_H_
+#ifndef TUE_CONFIG_LOADERS_YAML_HPP_
+#define TUE_CONFIG_LOADERS_YAML_HPP_
 
-#include "tue/config/resolve_config.h"
+#include "tue/config/resolve_config.hpp"
 
 #include <istream>
 #include <string>
