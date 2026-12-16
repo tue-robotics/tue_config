@@ -1,10 +1,10 @@
-#include "tue/config/reader.h"
-#include "tue/config/data.h"
-#include "tue/config/data_pointer.h"
-#include "tue/config/label.h"
-#include "tue/config/node.h"
-#include "tue/config/node_type.h"
-#include "tue/config/types.h"
+#include "tue/config/reader.hpp"
+#include "tue/config/data.hpp"
+#include "tue/config/data_pointer.hpp"
+#include "tue/config/label.hpp"
+#include "tue/config/node.hpp"
+#include "tue/config/node_type.hpp"
+#include "tue/config/types.hpp"
 #include <string>
 
 namespace tue::config

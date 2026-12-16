@@ -1,7 +1,7 @@
-#ifndef TUE_CONFIG_YAML_EMITTER_H_
-#define TUE_CONFIG_YAML_EMITTER_H_
+#ifndef TUE_CONFIG_YAML_EMITTER_HPP_
+#define TUE_CONFIG_YAML_EMITTER_HPP_
 
-#include "tue/config/types.h"
+#include "tue/config/types.hpp"
 
 #include <string>
 

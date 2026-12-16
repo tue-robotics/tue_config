@@ -1,5 +1,5 @@
-#include "resolve_functions.h"
-#include "tue/config/resolve_config.h"
+#include "resolve_functions.hpp"
+#include "tue/config/resolve_config.hpp"
 
 // ament_index_cpp deprecated the single-argument get_package_share_directory in 1.13 and removed its
 // header entirely in 1.14, replacing it with get_package_share_path. Guard on ament_index_cpp's own

@@ -1,5 +1,5 @@
-#include "tue/config/loaders/sdf.h"
-#include "tue/config/reader_writer.h"
+#include "tue/config/loaders/sdf.hpp"
+#include "tue/config/reader_writer.hpp"
 #include <gtest/gtest.h>
 
 #include <ament_index_cpp/version.h>

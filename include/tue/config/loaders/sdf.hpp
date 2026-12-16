@@ -1,5 +1,5 @@
-#ifndef TUE_CONFIG_LOADERS_SDF_H_
-#define TUE_CONFIG_LOADERS_SDF_H_
+#ifndef TUE_CONFIG_LOADERS_SDF_HPP_
+#define TUE_CONFIG_LOADERS_SDF_HPP_
 
 #include <istream>
 #include <string>
@@ -43,4 +43,4 @@ bool loadFromSDFFile(const std::string& filename, ReaderWriter& config);
 
 } // End of namespace tue
 
-#endif // TUE_CONFIG_LOADERS_SDF_H_
+#endif // TUE_CONFIG_LOADERS_SDF_HPP_

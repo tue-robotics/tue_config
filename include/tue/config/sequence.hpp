@@ -1,7 +1,7 @@
-#ifndef TUE_CONFIG_SEQUENCE_H_
-#define TUE_CONFIG_SEQUENCE_H_
+#ifndef TUE_CONFIG_SEQUENCE_HPP_
+#define TUE_CONFIG_SEQUENCE_HPP_
 
-#include "node.h"
+#include "node.hpp"
 
 #include <vector>
 

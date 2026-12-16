@@ -1,9 +1,9 @@
-#include "tue/config/loaders/yaml.h"
+#include "tue/config/loaders/yaml.hpp"
 
-#include "loader_functions.h"
-#include "resolve_functions.h"
-#include "tue/config/reader_writer.h"
-#include "tue/config/resolve_config.h"
+#include "loader_functions.hpp"
+#include "resolve_functions.hpp"
+#include "tue/config/reader_writer.hpp"
+#include "tue/config/resolve_config.hpp"
 
 #include <sstream>
 #include <string>

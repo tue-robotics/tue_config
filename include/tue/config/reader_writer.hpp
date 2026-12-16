@@ -1,9 +1,9 @@
-#ifndef TUE_CONFIG_READER_WRITER_H_
-#define TUE_CONFIG_READER_WRITER_H_
+#ifndef TUE_CONFIG_READER_WRITER_HPP_
+#define TUE_CONFIG_READER_WRITER_HPP_
 
-#include "tue/config/data.h"
-#include "tue/config/resolve_config.h"
-#include "tue/config/types.h"
+#include "tue/config/data.hpp"
+#include "tue/config/resolve_config.hpp"
+#include "tue/config/types.hpp"
 
 #include <iostream>
 

@@ -1,4 +1,4 @@
-#include "tue/config/binary_reader.h"
+#include "tue/config/binary_reader.hpp"
 
 #include <cstring>
 #include <string>

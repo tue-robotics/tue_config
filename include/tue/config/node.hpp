@@ -1,10 +1,10 @@
-#ifndef TUE_CONFIG_NODE_H_
-#define TUE_CONFIG_NODE_H_
+#ifndef TUE_CONFIG_NODE_HPP_
+#define TUE_CONFIG_NODE_HPP_
 
-#include "tue/config/label.h"
-#include "tue/config/node_type.h"
-#include "tue/config/types.h"
-#include "tue/config/variant.h"
+#include "tue/config/label.hpp"
+#include "tue/config/node_type.hpp"
+#include "tue/config/types.hpp"
+#include "tue/config/variant.hpp"
 
 #include <map>
 

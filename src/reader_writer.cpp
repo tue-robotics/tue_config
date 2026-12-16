@@ -1,28 +1,28 @@
-#include "tue/config/reader_writer.h"
-#include "tue/config/data.h"
-#include "tue/config/data_pointer.h"
-#include "tue/config/label.h"
-#include "tue/config/node.h"
+#include "tue/config/reader_writer.hpp"
+#include "tue/config/data.hpp"
+#include "tue/config/data_pointer.hpp"
+#include "tue/config/label.hpp"
+#include "tue/config/node.hpp"
 
 // Merge
-#include "tue/config/map.h"
-#include "tue/config/node_type.h"
-#include "tue/config/resolve_config.h"
-#include "tue/config/sequence.h"
+#include "tue/config/map.hpp"
+#include "tue/config/node_type.hpp"
+#include "tue/config/resolve_config.hpp"
+#include "tue/config/sequence.hpp"
 
 #include <boost/smart_ptr/make_shared_object.hpp>
 #include <console_bridge/console.h>
 
 // SDF
-#include "tue/config/loaders/sdf.h"
+#include "tue/config/loaders/sdf.hpp"
 
 // XML
-#include "tue/config/loaders/xml.h"
+#include "tue/config/loaders/xml.hpp"
 
 // YAML
-#include "tue/config/loaders/yaml.h"
-#include "tue/config/types.h"
-#include "tue/config/yaml_emitter.h"
+#include "tue/config/loaders/yaml.hpp"
+#include "tue/config/types.hpp"
+#include "tue/config/yaml_emitter.hpp"
 #include <ctime>
 #include <ostream>
 #include <sstream>

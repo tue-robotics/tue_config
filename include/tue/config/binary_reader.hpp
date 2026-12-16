@@ -1,5 +1,5 @@
-#ifndef TUE_CONFIG_BINARY_READER_H_
-#define TUE_CONFIG_BINARY_READER_H_
+#ifndef TUE_CONFIG_BINARY_READER_HPP_
+#define TUE_CONFIG_BINARY_READER_HPP_
 
 #include <string>
 #include <vector>

@@ -1,10 +1,10 @@
-#ifndef TUE_CONFIG_DATA_H_
-#define TUE_CONFIG_DATA_H_
+#ifndef TUE_CONFIG_DATA_HPP_
+#define TUE_CONFIG_DATA_HPP_
 
-#include "tue/config/types.h"
+#include "tue/config/types.hpp"
 
-#include "tue/config/label.h"
-#include "tue/config/node.h"
+#include "tue/config/label.hpp"
+#include "tue/config/node.hpp"
 #include <map>
 #include <vector>
 

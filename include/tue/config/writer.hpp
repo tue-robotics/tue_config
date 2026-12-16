@@ -1,7 +1,7 @@
-#ifndef TUE_CONFIG_WRITER_H_
-#define TUE_CONFIG_WRITER_H_
+#ifndef TUE_CONFIG_WRITER_HPP_
+#define TUE_CONFIG_WRITER_HPP_
 
-#include "tue/config/data.h"
+#include "tue/config/data.hpp"
 
 namespace tue
 {

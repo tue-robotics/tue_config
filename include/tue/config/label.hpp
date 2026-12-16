@@ -1,5 +1,5 @@
-#ifndef TUE_CONFIG_LABEL_H_
-#define TUE_CONFIG_LABEL_H_
+#ifndef TUE_CONFIG_LABEL_HPP_
+#define TUE_CONFIG_LABEL_HPP_
 
 #include <string>
 

@@ -1,9 +1,9 @@
-#include "tue/config/read.h"
+#include "tue/config/read.hpp"
 
-#include "tue/config/data_pointer.h"
-#include "tue/config/loaders/yaml.h"
-#include "tue/config/reader_writer.h"
-#include "tue/config/resolve_config.h"
+#include "tue/config/data_pointer.hpp"
+#include "tue/config/loaders/yaml.hpp"
+#include "tue/config/reader_writer.hpp"
+#include "tue/config/resolve_config.hpp"
 #include <istream>
 #include <string>
 

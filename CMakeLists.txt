@@ -45,7 +45,7 @@ if(NOT TARGET yaml-cpp::yaml-cpp AND TARGET yaml-cpp)
 endif()
 
 # to show header files in Qt Creator
-file(GLOB_RECURSE HEADER_FILES include/*.h)
+file(GLOB_RECURSE HEADER_FILES include/*.hpp)
 
 # ------------------------------------------------------------------------------------------------
 #                                              BUILD
@@ -59,9 +59,9 @@ add_library(${PROJECT_NAME} SHARED
   src/data.cpp
   src/data_pointer.cpp
   src/loaders/loader_functions.cpp
-  src/loaders/loader_functions.h
+  src/loaders/loader_functions.hpp
   src/loaders/resolve_functions.cpp
-  src/loaders/resolve_functions.h
+  src/loaders/resolve_functions.hpp
   src/loaders/sdf.cpp
   src/loaders/xml.cpp
   src/loaders/yaml.cpp
